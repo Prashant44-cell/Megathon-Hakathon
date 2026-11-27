@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795793755988,
+      "tag": "0000_easy_rumiko_fujikawa",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795795559761,
+      "tag": "0001_shallow_whiplash",
+      "breakpoints": true
+    }
+  ]
+}
